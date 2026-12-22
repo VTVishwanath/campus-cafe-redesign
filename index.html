@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBean Campus Café</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>GreenBean Campus Café</h1>
+    <button id="theme-toggle">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <section class="filter-section">
+      <button data-filter="all">All</button>
+      <button data-filter="coffee">Coffee</button>
+      <button data-filter="snacks">Snacks</button>
+    </section>
+
+    <section id="menu-grid">
+      <div class="card" data-category="coffee">Latte</div>
+      <div class="card" data-category="coffee">Cappuccino</div>
+      <div class="card" data-category="snacks">Croissant</div>
+      <div class="card" data-category="snacks">Muffin</div>
+    </section>
+
+    <section id="feedback-form">
+      <input type="text" placeholder="Anonymized User" name="name">
+      <textarea placeholder="Your feedback here..." name="message"></textarea>
+      <button type="submit">Submit</button>
+    </section>
+    <p id="form-status"></p>
+  </main>
+
+  <footer>
+    <p>Note: This site uses AI for content generation. See our AI policy for details.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
